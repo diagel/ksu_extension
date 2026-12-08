@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gupdate xmlns='http://www.google.com/update2/response' protocol='2.0'>
+  <app appid='gjbnmipbajibghndhioeejmnibnjnaol'>
+    <updatecheck
+      codebase='https://diagel.github.io/ksu_extension/matematika-youtube-1.3.0.crx'
+      version='1.3.0'
+      prodversionmin='101.0.0.0'
+    />
+  </app>
+</gupdate>
